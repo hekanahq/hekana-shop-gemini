@@ -1,0 +1,13 @@
+{
+  "name": "hekana-shop",
+  "version": "1.0.0",
+  "description": "Shop independent online stores in Egypt: search products, EGP prices, delivery cost to your governorate, and a cash-on-delivery checkout link from the store.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "hekana-shop": {
+      "type": "http",
+      "url": "https://api.hekana.com/api/v1/agent-commerce/shop/mcp",
+      "timeout": 30000
+    }
+  }
+}
